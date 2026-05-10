@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "boleto": "1001",
+    "nombre": "Ana",
+    "apellidos": "Martinez Lopez",
+    "telefono": "9611234567",
+    "correo": "ana.martinez@example.com"
+  },
+  {
+    "id": 2,
+    "boleto": "1002",
+    "nombre": "Carlos",
+    "apellidos": "Hernandez Perez",
+    "telefono": "9612345678",
+    "correo": "carlos.hernandez@example.com"
+  },
+  {
+    "id": 3,
+    "boleto": "1003",
+    "nombre": "Mariana",
+    "apellidos": "Gomez Ruiz",
+    "telefono": "9613456789",
+    "correo": "mariana.gomez@example.com"
+  },
+  {
+    "id": 4,
+    "boleto": "1004",
+    "nombre": "Luis",
+    "apellidos": "Ramirez Cruz",
+    "telefono": "9614567890",
+    "correo": "luis.ramirez@example.com"
+  },
+  {
+    "id": 5,
+    "boleto": "1005",
+    "nombre": "Sofia",
+    "apellidos": "Castillo Diaz",
+    "telefono": "9615678901",
+    "correo": "sofia.castillo@example.com"
+  }
+]

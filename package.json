@@ -1,0 +1,16 @@
+{
+  "name": "sistema-rifa-api",
+  "version": "1.0.0",
+  "description": "API y cliente web para administrar participantes de una rifa.",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js"
+  },
+  "keywords": [
+    "api",
+    "rifa",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT"
+}
